@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="arm块工程代码理解.vcxproj" />
+  <Project Path="arm块工程代码理解.vcxproj" Id="9e4cbdbe-fda6-4a25-8be6-c0296c07c006" />
 </Solution>
