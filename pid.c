@@ -1,4 +1,4 @@
-d = (err - prev_err)/ dt        //微分算法
+﻿d = (err - prev_err)/ dt        //微分算法
 d_raw = -(meas - prev_meas )/dt //两者等价
 err = target - meas             //误差
 prev_err = target - prev_meas   //上次误差
